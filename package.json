@@ -1,0 +1,28 @@
+{
+  "name": "api-contract-shield",
+  "version": "1.0.0",
+  "description": "Clean-room Node.js + TypeScript CLI and library for JSON Schema subset validation, API contract breaking-change diffing, HMAC-SHA256 webhook verification, and live HTTP contract smoke testing.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "bin": {
+    "api-contract-shield": "./src/cli.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.ts",
+    "cli": "node src/cli.ts"
+  },
+  "keywords": [
+    "api-contract",
+    "json-schema",
+    "webhook",
+    "hmac-sha256",
+    "breaking-change",
+    "typescript"
+  ],
+  "license": "MIT"
+}
